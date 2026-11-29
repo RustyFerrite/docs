@@ -47,6 +47,7 @@ nav:
       - Overview: game/index.md
   - Launcher:
       - Overview: launcher/index.md
+      - Instances and game versions: launcher/versions.md
   - Build tools:
       - Overview: buildtools/index.md
   - Modding:
