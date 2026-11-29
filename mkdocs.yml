@@ -1,0 +1,57 @@
+site_name: Rusty Ferrite
+site_description: Documentation for Rusty Ferrite, an unofficial open-source game in Rust that plays Minecraft Java worlds from your own copy.
+site_url: https://rustyferrite.github.io/docs/
+repo_url: https://github.com/RustyFerrite/docs
+repo_name: RustyFerrite/docs
+edit_uri: edit/main/docs/
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Not Minecraft (legal): legal.md
+  - Project:
+      - Versions: versioning.md
+      - Branches and releases: branching.md
+  - Game:
+      - Overview: game/index.md
+  - Launcher:
+      - Overview: launcher/index.md
+  - Build tools:
+      - Overview: buildtools/index.md
+  - Modding:
+      - Overview: modding/index.md
+      - Compatibility: modding/compatibility.md
+
+extra:
+  generator: false
